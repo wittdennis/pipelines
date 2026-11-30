@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.77](https://github.com/wittdennis/pipelines/compare/35697c550178686814921901e4a556b93c2894de..2.0.77) - 2026-11-30
+#### Bug Fixes
+- (**deps**) update softprops/action-gh-release action to v3.0.5 - ([35697c5](https://github.com/wittdennis/pipelines/commit/35697c550178686814921901e4a556b93c2894de)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.76](https://github.com/wittdennis/pipelines/compare/8b6894ff15980fd60fe750a122560b07a8841f4c..2.0.76) - 2026-11-25
 #### Bug Fixes
 - (**deps**) update ansible/ansible-lint action to v26.11.1 - ([611b4c9](https://github.com/wittdennis/pipelines/commit/611b4c9fd81c01fdc4c81032c04e6095e76a3ee0)) - wittdennis-renovate[bot]
