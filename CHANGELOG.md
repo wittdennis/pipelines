@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.80](https://github.com/wittdennis/pipelines/compare/5c100cd8aa822ebb853fb5a023322a99eb46ab0a..2.0.80) - 2026-12-08
+#### Bug Fixes
+- (**deps**) update dependency golang/go to v1.27.5 - ([5c100cd](https://github.com/wittdennis/pipelines/commit/5c100cd8aa822ebb853fb5a023322a99eb46ab0a)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.79](https://github.com/wittdennis/pipelines/compare/2cf1df85944e6932a365ea60672c51f3c07496c3..2.0.79) - 2026-12-07
 #### Bug Fixes
 - (**deps**) update dependency goreleaser/goreleaser to v2.20.5 - ([2cf1df8](https://github.com/wittdennis/pipelines/commit/2cf1df85944e6932a365ea60672c51f3c07496c3)) - wittdennis-renovate[bot]
