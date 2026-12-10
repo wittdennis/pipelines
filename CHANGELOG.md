@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.81](https://github.com/wittdennis/pipelines/compare/0d6fc1e701e9227f846bdfa13d9d683f0d271ec9..2.0.81) - 2026-12-10
+#### Bug Fixes
+- (**deps**) update dependency golangci/golangci-lint to v2.16.0 - ([c2d8a48](https://github.com/wittdennis/pipelines/commit/c2d8a48cdb9ecf5954bcda647c1d528fb01a1f64)) - wittdennis-renovate[bot]
+- (**deps**) update redhat-actions/buildah-build action to v3.2.0 - ([0d6fc1e](https://github.com/wittdennis/pipelines/commit/0d6fc1e701e9227f846bdfa13d9d683f0d271ec9)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.80](https://github.com/wittdennis/pipelines/compare/5c100cd8aa822ebb853fb5a023322a99eb46ab0a..2.0.80) - 2026-12-08
 #### Bug Fixes
 - (**deps**) update dependency golang/go to v1.27.5 - ([5c100cd](https://github.com/wittdennis/pipelines/commit/5c100cd8aa822ebb853fb5a023322a99eb46ab0a)) - wittdennis-renovate[bot]
