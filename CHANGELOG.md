@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.84](https://github.com/wittdennis/pipelines/compare/ed2be0bae846ca9090367ad3376ab51aea3140e3..2.0.84) - 2026-12-22
+#### Bug Fixes
+- (**deps**) update dependency goreleaser/goreleaser to v2.20.7 - ([ed2be0b](https://github.com/wittdennis/pipelines/commit/ed2be0bae846ca9090367ad3376ab51aea3140e3)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.83](https://github.com/wittdennis/pipelines/compare/4b7681c9bb189d5c74db1410c8c26ae3e70c340a..2.0.83) - 2026-12-22
 #### Bug Fixes
 - (**deps**) update softprops/action-gh-release action to v3.1.0 - ([bce84be](https://github.com/wittdennis/pipelines/commit/bce84bee6683285585752818d2e84a4b23f21ba5)) - wittdennis-renovate[bot]
