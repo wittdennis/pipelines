@@ -9,5 +9,7 @@ permissions:
 jobs:
   release:
     uses: $/.github/workflows/cog-release.yaml
+    with:
+      release-app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
     secrets:
-      release-token: ${{ secrets.RELEASE_TOKEN}}
+      release-app-private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
