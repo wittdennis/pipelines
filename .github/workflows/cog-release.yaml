@@ -60,14 +60,27 @@ jobs:
           private-key: ${{ secrets.release-app-private-key }}
           permission-contents: write
 
+      - name: get app bot identity
+        id: bot
+        run: |
+          user_id="$(gh api "/users/${APP_SLUG}%5Bbot%5D" --jq .id)"
+          echo "name=${APP_SLUG}[bot]" >>"$GITHUB_OUTPUT"
+          echo "email=${user_id}+${APP_SLUG}[bot]@users.noreply.github.com" >>"$GITHUB_OUTPUT"
+        env:
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 # zizmor: ignore[artipacked]
         with:
           fetch-depth: 0
           token: ${{ steps.app-token.outputs.token }}
       - name: setup git config
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
+          git config user.name "$GIT_USER"
+          git config user.email "$GIT_EMAIL"
+        env:
+          GIT_USER: ${{ steps.bot.outputs.name }}
+          GIT_EMAIL: ${{ steps.bot.outputs.email }}
 
       - name: install goreleaser
         uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
@@ -93,8 +106,8 @@ jobs:
         with:
           command: bump
           args: ${{ steps.args.outputs.args }}
-          git-user: github-actions
-          git-user-email: github-actions@github.com
+          git-user: ${{ steps.bot.outputs.name }}
+          git-user-email: ${{ steps.bot.outputs.email }}
 
       - name: generate changelog
         run: cog changelog --at "${VERSION}" > GITHUB_CHANGELOG.md
