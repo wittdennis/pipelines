@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [3.0.0](https://github.com/wittdennis/pipelines/compare/b7d0f31e0ed3dd8549f741a035d2caca141cca83..3.0.0) - 2026-12-24
+#### Features
+- commit releases as the GitHub App bot user - ([be8dd4f](https://github.com/wittdennis/pipelines/commit/be8dd4fc5d0191f5003344bd4a8b5d2f2942d9e5)) - hermes-bot
+- ![BREAKING](https://img.shields.io/badge/BREAKING-red) release with a GitHub App installation token - ([b7d0f31](https://github.com/wittdennis/pipelines/commit/b7d0f31e0ed3dd8549f741a035d2caca141cca83)) - hermes-bot
+
+- - -
+
 ## [2.0.84](https://github.com/wittdennis/pipelines/compare/ed2be0bae846ca9090367ad3376ab51aea3140e3..2.0.84) - 2026-12-22
 #### Bug Fixes
 - (**deps**) update dependency goreleaser/goreleaser to v2.20.7 - ([ed2be0b](https://github.com/wittdennis/pipelines/commit/ed2be0bae846ca9090367ad3376ab51aea3140e3)) - wittdennis-renovate[bot]
