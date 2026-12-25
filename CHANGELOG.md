@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [3.0.1](https://github.com/wittdennis/pipelines/compare/64cef112d5f31bc35eb760b5b3abb9ffb0532663..3.0.1) - 2026-12-25
+#### Bug Fixes
+- (**deps**) update softprops/action-gh-release action to v3.1.1 - ([64cef11](https://github.com/wittdennis/pipelines/commit/64cef112d5f31bc35eb760b5b3abb9ffb0532663)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [3.0.0](https://github.com/wittdennis/pipelines/compare/b7d0f31e0ed3dd8549f741a035d2caca141cca83..3.0.0) - 2026-12-24
 #### Features
 - commit releases as the GitHub App bot user - ([be8dd4f](https://github.com/wittdennis/pipelines/commit/be8dd4fc5d0191f5003344bd4a8b5d2f2942d9e5)) - hermes-bot
